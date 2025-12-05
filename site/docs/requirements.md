@@ -87,7 +87,6 @@ Entities
     "description": "text",
     "image_url": "string (optional)",
     "difficulty_level": "enum('beginner', 'intermediate', 'advanced')",
-    "track_type": "enum('predefined', 'user_defined')",
     "estimated_time": "integer (optional; or computed)",
     "creator_user_id": "UUID (FK → User)",
     "state": "enum('draft', 'pending_review', 'published', 'rejected', 'pending_delete', 'deleted')"
@@ -104,7 +103,7 @@ Entities
     "title": "string",
     "description": "text",
     "image_url": "string (optional)",
-    "type": "enum('course', 'book', 'project', 'article', 'talk')",
+    "type": "enum('course', 'book', 'project', 'article', 'videos & media')",
     "difficulty_level": "enum('beginner', 'intermediate', 'advanced')",
     "estimated_time": "integer  // in hours",
     "creator_user_id": "UUID (FK → User)",

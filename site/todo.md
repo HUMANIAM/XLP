@@ -1,0 +1,2 @@
+- update requirements and diagrams after implementation
+- use UUIDs for all IDs (why? first)
